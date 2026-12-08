@@ -339,6 +339,8 @@ def _run(args):
   {C_YELLOW}HF_ENDPOINT{C_RESET}                         Hugging Face base URL for the backend's
                                       Hub lookups (https only; default
                                       https://huggingface.co)
+  {C_YELLOW}TT_NEWS_FEED_URL{C_RESET}                    News feed for the What's new page (https
+                                      JSON Feed); empty turns it off
 
 {C_ORANGE}{C_BOLD}Hardware:{C_RESET}
 {'=' * 80}
