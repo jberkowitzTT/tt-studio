@@ -42,6 +42,7 @@ import React from "react";
 import { Navigate } from "react-router-dom";
 import HardwarePage from "@/src/vesper/pages/hardware";
 import SettingsPage from "@/src/vesper/pages/settings";
+import PluginsPage from "@/src/vesper/pages/plugins";
 import DeploymentsPage from "@/src/vesper/pages/deployments";
 import RegisterModelPage from "../pages/RegisterModelPage";
 import ChatPage from "@/src/vesper/pages/chat";
@@ -84,6 +85,8 @@ export const DEPLOYMENTS_PATH = "/models-deployed";
 export const DEPLOYMENT_HISTORY_PATH = "/deployment-history";
 export const KNOWLEDGE_BASE_PATH = "/rag-management";
 export const SETTINGS_PATH = "/settings";
+/** Plugin management. Plugin pages live under their own routes (often /plugins/<id>), which rank higher. */
+export const PLUGINS_PATH = "/plugins";
 export const REGISTER_MODEL_PATH = "/register-model";
 
 // Function to generate routes based on environment variables
@@ -231,6 +234,12 @@ export const getRoutes = (): RouteConfig[] => {
       element: <SettingsPage />,
       condition: true,
       title: "Settings",
+    },
+    {
+      path: PLUGINS_PATH,
+      element: <PluginsPage />,
+      condition: true,
+      title: "Plugins",
     },
     {
       // catch all for all other routes
